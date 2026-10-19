@@ -1,4 +1,6 @@
-1. Feature: Language Selection - Marry Soe
-2. Feature: End Game Conditions - Marry Soe
-3. Feature: Story Navigation - Marry Soe
-4. Feature: Combat System - Marry Soe
+| <div align="center">PBI#</div> | <div align="center">PBI Title</div> | <div align="center">PBI Suggested By</div> |
+| :---: | :--- | :--- |
+| 1 | Feature: Language Selection | Marry|
+| 2 | Feature: Story Navigation | Marry|
+| 3 |Feature: End Game Conditions | Marry|
+| 4 | KA: Research loclization (langauge files) in C# | Marry|
