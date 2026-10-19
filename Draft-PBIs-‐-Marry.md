@@ -3,4 +3,4 @@
 | 1 | Feature: Language Selection | Marry|
 | 2 | Feature: Story Navigation | Marry|
 | 3 |Feature: End Game Conditions | Marry|
-| 4 | KA: Research loclization (langauge files) in C# | Marry|
+| 4 | KA: Research localization (language files) in C# | Marry|
