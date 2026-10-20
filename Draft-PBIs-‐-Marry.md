@@ -9,4 +9,7 @@
 | 7 | Feature: Create the Dragon Character | Jeramiah|
 | 8 | Feature: Create a Dice-Roll System | Jeramiah|
 | 9 | Feature: Combat system | Jeramiah|
-
+| 10 | Feature: Race | Adam|
+| 11 | Feature: Occupation | Adam |
+| 12 | Feature: Languages | Adam |
+| 13 | KA: Amacoration | Adam|
