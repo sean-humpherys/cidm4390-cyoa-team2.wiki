@@ -14,3 +14,4 @@
 | 11 | Feature: Occupation | 3 | 1 | Adam |
 | 12 | Feature: Languages | 3 | 1 | Adam |
 | 13 | KA: Enumerations | 1| 1 | Adam |
+| 14 | KA: Write Unit Tests| 1| 1 | All|
