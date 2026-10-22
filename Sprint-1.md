@@ -2,7 +2,7 @@
 |---:|---|---:|---|---|
 | 0 | Setup .Net Console. | 2 | 1 | Joseph |
 | 1 | Feature: Message Class | 5 | 1 | Marry |
-| 2 | Feature: Story Navigation | 5 | 1 | Marry |
+| 2 | Feature: Start Game | 5 | 1 | Marry |
 | 3 | Feature: End Game Conditions | 3 | 1 | Marry |
 | 4 | KA: Research localization (language files) in C# | 2 | 1 | Joseph |
 | 5 | Feature: Create a Character | 5 | 1 | Jeramiah |
