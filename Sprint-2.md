@@ -6,4 +6,4 @@
 | 18| Fix: Create the Dragon Character | 3 | 2| Jeramiah |
 | 19| Fix: Create a Dice-Roll System | 3| 2| Joseph |
 | 20| Fix: Combat system | 3| 2| Joseph |
-| 21| Implement: Language Selection | 3 | 2| Adam |
+| 21| Implement: Language Selection | 5| 2| Adam |
