@@ -1,9 +1,9 @@
 | PBI# | Issue Title | ESP | Sprint? | Assignee |
 |---:|---|---:|---|---|
-| 15| Fix: Message Class | 3| 2| Marry |
-| 16| Fix: Start Game | 3| 2| Marry |
-| 17| Fix: Create a Character | 3| 2| Jeramiah |
-| 18| Fix: Create the Dragon Character | 3 | 2| Jeramiah |
-| 19| Fix: Create a Dice-Roll System | 3| 2| Joseph |
-| 20| Fix: Combat system | 3| 2| Joseph |
+| 20| Refactor Player class according to class diagram | 5| 2| Jeramiah|
 | 21| Implement: Language Selection | 5| 2| Adam |
+| 22| Convert language text files into jscon files | 5| 2| Adam |
+| 24| Refactor Dragon Class | 5| 2| Jeramiah|
+| 25| Refactor Combat Class | 5| 2| Joseph|
+| 26| Refactor other classes as needed | 2| 2| Marry
+| 27| Delete PBI 15, 16, 17, 18, 19 | 1 | 2| Marry
