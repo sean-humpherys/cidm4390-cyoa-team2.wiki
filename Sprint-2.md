@@ -6,4 +6,3 @@
 | 24| Refactor Dragon Class | 3| 2| Jeramiah|
 | 25| Refactor Combat Class | 3| 2| Joseph|
 | 26| Refactor other classes as needed | 2| 2| Marry
-| 27| Delete PBI 15, 16, 17, 18, 19 | 1 | 2| Marry
